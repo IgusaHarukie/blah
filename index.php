@@ -9,7 +9,8 @@
     <meta name="description" content="">
     <meta name="author" content="">
 
-    <title>PHP Crud - PPLG1</title>
+
+    <title>Siakad | webDev school</title>
 
     <!-- Custom fonts for this template-->
     <link href="vendor/fontawesome-free/css/all.min.css" rel="stylesheet" type="text/css">
@@ -35,7 +36,7 @@
                 <div class="sidebar-brand-icon rotate-n-15">
                     <i class="fas fa-laugh-wink"></i>
                 </div>
-                <div class="sidebar-brand-text mx-3">PHP Crud PPLG <sup>1</sup></div>
+                <div class="sidebar-brand-text mx-3">SMKN 1 ciomas <sup></sup></div>
             </a>
 
             <!-- Divider -->
@@ -54,12 +55,13 @@
             <!-- Heading -->
             
 
+
             <!-- Nav Item - Pages Collapse Menu -->
             <li class="nav-item">
                 <a class="nav-link collapsed" href="#" data-toggle="collapse" data-target="#collapseTwo"
                     aria-expanded="true" aria-controls="collapseTwo">
                     <i class="fas fa-fw fa-cog"></i>
-                    <span>Data Akademik</span>
+                    <span>Data akademik</span>
                 </a>
                 <div id="collapseTwo" class="collapse" aria-labelledby="headingTwo" data-parent="#accordionSidebar">
                     <div class="bg-white py-2 collapse-inner rounded">
@@ -71,8 +73,6 @@
             </li>
 
             <!-- Nav Item - Utilities Collapse Menu -->
-    
-
 
             <!-- Divider -->
             <hr class="sidebar-divider d-none d-md-block">
@@ -100,7 +100,7 @@
                     </button>
 
                     <!-- Topbar Search -->
-                    
+
 
                     <!-- Topbar Navbar -->
                     <ul class="navbar-nav ml-auto">
@@ -131,10 +131,8 @@
 
                         <!-- Nav Item - Alerts -->
                         
-
                         <!-- Nav Item - Messages -->
                         
-                        <div class="topbar-divider d-none d-sm-block"></div>
 
                         <!-- Nav Item - User Information -->
                         <li class="nav-item dropdown no-arrow">
@@ -147,7 +145,7 @@
                             <!-- Dropdown - User Information -->
                             <div class="dropdown-menu dropdown-menu-right shadow animated--grow-in"
                                 aria-labelledby="userDropdown">
-                                
+                               
                                 <div class="dropdown-divider"></div>
                                 <a class="dropdown-item" href="#" data-toggle="modal" data-target="#logoutModal">
                                     <i class="fas fa-sign-out-alt fa-sm fa-fw mr-2 text-gray-400"></i>
@@ -165,10 +163,11 @@
                 <div class="container-fluid">
 
                     <!-- Page Heading -->
-                    <h1 class="h3 mb-4 text-gray-800">Implementasi CRUD PHP Native - PPLG 1</h1>
+                    <h1 class="h3 mb-4 text-gray-800">Selamat Datang</h1>
+                    <h3>Aplikasi Siakad | WebDev School</h3>
                     <br>
                     <div class="row">
-                    <!-- Earnings (Monthly) Card Example -->
+                     <!-- Earnings (Monthly) Card Example -->
                         <div class="col-xl-3 col-md-6 mb-4">
                             <div class="card border-left-primary shadow h-100 py-2">
                                 <div class="card-body">
@@ -176,7 +175,6 @@
                                         <div class="col mr-2">
                                             <div class="text-xs font-weight-bold text-primary text-uppercase mb-1">
                                                 Data Siswa</div>
-                                            <div class="h5 mb-0 font-weight-bold text-gray-800">150 Orang</div>
                                         </div>
                                         <div class="col-auto">
                                             <i class="fas fa-calendar fa-2x text-gray-300"></i>
@@ -185,6 +183,7 @@
                                 </div>
                             </div>
                         </div>
+                         <!-- Earnings (Monthly) Card Example -->
                         <div class="col-xl-3 col-md-6 mb-4">
                             <div class="card border-left-primary shadow h-100 py-2">
                                 <div class="card-body">
@@ -192,7 +191,6 @@
                                         <div class="col mr-2">
                                             <div class="text-xs font-weight-bold text-primary text-uppercase mb-1">
                                                 Data Kelas</div>
-                                            <div class="h5 mb-0 font-weight-bold text-gray-800">10 Ruang</div>
                                         </div>
                                         <div class="col-auto">
                                             <i class="fas fa-calendar fa-2x text-gray-300"></i>
@@ -201,14 +199,14 @@
                                 </div>
                             </div>
                         </div>
+                         <!-- Earnings (Monthly) Card Example -->
                         <div class="col-xl-3 col-md-6 mb-4">
                             <div class="card border-left-primary shadow h-100 py-2">
                                 <div class="card-body">
                                     <div class="row no-gutters align-items-center">
                                         <div class="col mr-2">
                                             <div class="text-xs font-weight-bold text-primary text-uppercase mb-1">
-                                                Data Kompetensi Keahlian</div>
-                                            <div class="h5 mb-0 font-weight-bold text-gray-800">5 Jurusan</div>
+                                                Data Jurusan</div>
                                         </div>
                                         <div class="col-auto">
                                             <i class="fas fa-calendar fa-2x text-gray-300"></i>
@@ -217,9 +215,7 @@
                                 </div>
                             </div>
                         </div>
-                    </div>
-                        
-
+                        </div>
 
                 </div>
                 <!-- /.container-fluid -->
@@ -231,7 +227,7 @@
             <footer class="sticky-footer bg-white">
                 <div class="container my-auto">
                     <div class="copyright text-center my-auto">
-                        <span>Copyright &copy; PPLG 1 - SMKN 1 Ciomas</span>
+                        <span>Copyright &copy; Siakad | WebDevSchool</span>
                     </div>
                 </div>
             </footer>
